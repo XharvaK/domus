@@ -1,4 +1,4 @@
-# Domus
+# domus
 
 **Give your agent a home.**
 
